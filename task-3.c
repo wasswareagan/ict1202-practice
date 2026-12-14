@@ -2,7 +2,7 @@
 
 int main(void){
 
-  printf("Rolex Price List\n");
+  printf("Item \t Price (UGX)\n");
   printf("Rolex \t  2000\n");
   printf("Extra Egg \t 500\n");
   printf("Packing \t 200\n");
