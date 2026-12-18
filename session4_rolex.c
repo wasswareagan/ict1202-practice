@@ -25,6 +25,7 @@ int main(){
   int packing = takeaway * PACKING_PRICE;
   int total = rolex_cost + egg_cost + packing;
 
+  //OUTPUT
   printf("\n MAAMA SARAH'S ROLEX \n");
   printf("=======================\n");
   printf("Rolex x %d: \t %d\n", rolex, rolex_cost);
